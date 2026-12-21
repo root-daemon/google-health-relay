@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="google-health-relay logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a6e"/>
+      <stop offset="1" stop-color="#d6246e"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#0f172a"/>
+  <path d="M64 104 C30 82 16 64 16 46 C16 32 27 22 40 22 C50 22 58 28 64 36 C70 28 78 22 88 22 C101 22 112 32 112 46 C112 64 98 82 64 104 Z" fill="url(#g)"/>
+  <polyline points="22,60 44,60 52,44 62,78 72,52 78,60 106,60" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#38bdf8">
+    <circle cx="96" cy="96" r="18"/>
+  </g>
+  <path d="M88 96 h14 m-5 -6 l6 6 l-6 6" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

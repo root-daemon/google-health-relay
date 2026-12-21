@@ -14,7 +14,7 @@ Read `README.md` first for endpoints and setup. These are the rules for changing
 
 ## Before you ship a change
 
-1. Dry run what you touched: `.venv/bin/python health_relay.py once | heart | type <type>`.
+1. Run `pytest -q`, then dry-run what you touched: `.venv/bin/python health_relay.py once | heart | type <type>`.
 2. If you touched sleep or heart code, compare old and new output for the existing fields (ignore `checkedAt`). They must be identical.
 3. Restart and check every endpoint locally:
    ```bash
