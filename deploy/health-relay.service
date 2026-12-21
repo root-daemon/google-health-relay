@@ -1,0 +1,22 @@
+# systemd --user unit. Install:
+#   cp deploy/health-relay.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now health-relay
+#   loginctl enable-linger "$USER"   # keep running after logout
+# %h is your home directory. Edit the paths if you cloned somewhere else.
+[Unit]
+Description=google-health-relay (Google Health JSON on 127.0.0.1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/google-health-relay
+Environment=GOOGLE_HEALTH_TOKEN_PATH=%h/.google-health-mcp/token.json
+Environment=DATA_DIR=%h/google-health-relay/data
+Environment=PORT=8788
+Environment=TZ_OFFSET_MIN=330
+ExecStart=%h/google-health-relay/.venv/bin/python %h/google-health-relay/health_relay.py serve
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target

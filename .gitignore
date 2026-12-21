@@ -1,0 +1,11 @@
+# secrets
+token.json
+*.json.bak
+client_secret*.json
+# published health data (personal)
+data/
+*.json
+!deploy/*.json
+# python
+__pycache__/
+.venv/
